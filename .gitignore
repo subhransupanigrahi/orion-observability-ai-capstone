@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.DS_Store
+.env
+data/raw/*.csv
+data/processed/*.csv
+reports/figures/*.png
+models/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!reports/figures/.gitkeep
+!models/.gitkeep
